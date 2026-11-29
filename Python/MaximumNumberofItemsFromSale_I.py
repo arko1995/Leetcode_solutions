@@ -13,9 +13,9 @@ class Solution:
             freq[factor] += 1
             min_price = min(min_price, price)
 
-        for i in range(1, 1500):
+        for i in range(1, 1501):
 
-            for j in range(i, 1500, i):
+            for j in range(i, 1501, i):
                 count[i] += freq[j]
 
         dp = [0] * (budget + 1)
@@ -23,7 +23,7 @@ class Solution:
         for factor, cost in items:
             value = count[factor]
 
-            for b in range(budget, cost, -1):
+            for b in range(budget, cost - 1, -1):
                 dp[b] = max(dp[b], dp[b - cost] + value)
 
         ans: int = 0
