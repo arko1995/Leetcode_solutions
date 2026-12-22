@@ -8,7 +8,7 @@ class Solution:
             map[s[i]] = map.get(s[i], 0) + 1
 
         count = list(map.values())
-        count.sort()
+        count.sort(reverse=True)
 
         sum = 0
 
