@@ -13,6 +13,8 @@ const flipLights = function (n, presses) {
 
   if (presses === 1) return 4;
   if (presses === 2) return 7;
+
+  return 8;
 };
 
 console.log(flipLights(2, 1));
