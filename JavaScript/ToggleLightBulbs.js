@@ -16,4 +16,4 @@ const toggleLightBulbs = function (bulbs) {
   return ans;
 };
 
-console.log(toggleLightBulbs([100, 100]));
+console.log(toggleLightBulbs([100, 100])``);
