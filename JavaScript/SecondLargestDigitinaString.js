@@ -11,7 +11,7 @@ const secondHighest = function (s) {
 
   ans.sort((a, b) => b - a);
 
-  return ans.length > 2 ? ans[1] : -1;
+  return ans.length >= 2 ? ans[1] : -1;
 };
 
 console.log(secondHighest("dfa12321afd"));
